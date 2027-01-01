@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tap Replay</string>
+    <string name="service_description">Records your taps while recording is on, and replays them. It cannot read the content of the screen, and nothing leaves the phone.</string>
+    <string name="tile_label">Tap Replay</string>
+    <string name="consent">Tap Replay uses Android’s accessibility service to do two things:\n\n•  While you are recording, it notes where and when you touch the screen, and passes each touch on to the app you are using.\n\n•  While a recording plays, it performs those touches for you in whatever app is on the screen.\n\nThis includes anything you touch while recording, so do not record yourself typing passwords or PINs.\n\nIt cannot read what is on your screen. Recordings are stored only on this phone: the app has no internet access and sends nothing to anyone.\n\nYou can turn the service off at any time in the accessibility settings.</string>
+</resources>
